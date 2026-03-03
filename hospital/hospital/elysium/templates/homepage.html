@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    {% load static %}
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+      <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <link >
+  
+
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        header{
+            width:100%;
+            height:12vh;
+            background-color:#e52165;  
+         font-size:30px;
+            padding: 20px;
+            color: rgb(239, 247, 239);
+           
+        
+        }
+             .dance{
+                font-size: 20px;
+                border-radius:180px;
+               width:280px;
+               height:45px;
+                margin-left:750px;
+                font-family: "gill sans"; 
+                color: whitesmoke;
+                background-color:#0d1137;
+                border: 2px solid black;
+            } */
+            i{
+                margin-left:60px;
+                padding: 10px;
+            }
+            nav{
+                width: 90%;
+                height:14vh;
+               text-decoration: none;
+               margin-left: 50px;
+               background-color:#0d1137;
+               text-align: center;
+                }
+            .ul{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                padding: 20px;
+                text-decoration: none;
+                 gap:40px;
+                 color: whitesmoke;
+                
+            }
+            .li{
+        padding: 2px;
+        list-style-type: none;
+        padding: 10px;
+        text-decoration: none;
+       
+        }
+        .link{
+            font-size:20px;
+            text-decoration: none;
+            padding: 10px 20px;
+            color:whitesmoke; 
+            
+        }
+        section{
+            width: 100%;
+            min-height: auto;
+             
+        }
+        
+    
+  
+  .link {
+  text-decoration: none;
+  position: relative;
+  transition: 0.4s;
+}
+
+.link::before {
+content:"";
+  position: absolute;
+  width: 0;
+  height: 4px;
+  bottom: 0;
+  left: 50%;
+  background-color:#e52165;
+  transition: all 0.4s;
+}
+
+.link:hover::before {
+  width: 100%;
+  left: 0;
+}
+
+    
+   
+    
+   
+   
+  
+  .container{
+    background-color: #0d1137;
+    color: whitesmoke;
+    font-size:20px;
+    border-radius:180px;
+    padding:60px;
+    text-align: left;
+    border-left: 20px;
+  }
+  .smile{
+    color: #e52165;
+  }
+
+  .sun{
+    color: #0d1137;
+  }
+  .container1{
+    background-color: #0d1137;
+    color: whitesmoke;
+
+  }
+  
+   
+   section{
+    font-size:22px;
+    
+   }
+   .solo{
+    display: flex;
+   
+
+   }
+   h2{
+    color: #e52165;
+    text-align: center;
+  
+   }
+  .god{
+   padding: 20px;
+   width:40%;
+   
+   display: block;
+  
+  }
+  .dance1{
+    text-align: center;
+    margin-left:250px;
+    width:250px;
+    border-radius: 200pc;
+    color: whitesmoke;
+    background-color: #0d1137;
+    margin-top: 20px;
+  }
+  h1{
+    text-align: center;
+  }
+  .see {
+    text-align: center;
+
+  }
+  .more{
+    text-align: center;
+    margin-left: 30px;
+    
+  }
+  .happy{
+  text-align: center;
+  width:20%;
+  padding: 20px;
+  margin-left:580px;
+  border-radius: 200px;
+  color:whitesmoke;
+  background-color:#0d1137;
+  }
+  h4{
+    font-size: 22px;
+  }
+  button:hover::before {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px #e52165;
+}
+
+button:hover {
+  color: #e52165;
+  box-shadow: 0 0 5px #e52165;
+  text-shadow: 0 0 5px #e52165;
+}
+img{
+            padding:25px;
+            margin-left: 30px;
+        }
+        footer{
+            background-color:#0d1137;
+            min-height:400px;
+            display: flex;
+            
+            
+        }
+    a{
+            color:whitesmoke;
+            margin-left:55px;
+            font-size:22px;
+            
+            
+        }
+        .loss{
+            color:#e52165;
+            font-size:22px;
+            margin-left:55px;
+            margin-top: 30px;
+        }
+       .hi {
+
+            color: whitesmoke;
+            margin-right:65px;
+            font-size:33px;
+             margin-top:60px; 
+            display: flex;
+        
+        }
+        .jii{
+            color: whitesmoke;
+            margin-left:55px;
+            margin-top:60px;
+           
+        }
+        .a:hover::before {
+  transform: scale(1.5);
+  box-shadow: 0 0 60px  #dfd10a;
+}
+
+.a:hover {
+  color: #dfd10a;
+  box-shadow: 0 0 8px #dfd10a;
+  text-shadow: 0 0 8px #dfd10a;
+}
+.moon {
+    display: flex;
+    margin-right: 30px;
+}
+.may{
+    color:#e52165;
+    font-size: 22px;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+
+
+.chii{
+    text-decoration: none;
+    top: 20px;   }
+
+    .cool{
+    font-size: 25px;
+    
+    background-color: #0d1137;
+    color: whitesmoke;
+    text-align: center;
+    height:100px;
+    padding: 20px;
+
+} 
+
+  
+  
+   
+    </style>
+    
+    
+</head>
+<body>
+  
+       
+    <header>
+   
+        <span> MADURAI HOSPITALS</span>
+            <button class="dance"><a href="/books">MAKE AN APPONIMENT</a></button>
+              <i class="fa-solid fa-bars" ></i> </i> 
+    </header>
+    <nav>
+       
+         <ul class="ul"> 
+         <li class="li"><a href="/home" class="link">Home</a></li>
+          <li class="li"><a href="/about" class="link">AboutsUs</a></li>
+         <li class="li"><a href="/departments" class="link" >Department </i></a></li>
+           <li class="li"><a href="#main" class="link">Multispeciality </a></li>
+            <li class="li"><a href="/contact" class="link">Contact</a></li>
+           <form class="ram" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+               <hr>
+         </ul>
+        <main>
+    </nav><hr>
+    <main>
+    <section>
+    
+        <h1>Welcome</h1>
+        
+      <div class="solo">
+      <img src="{% static 'home imge.jpg' %}" alt="" width="50%" height="500px" >
+      <div class="god">
+      <p><h2>Making HealthCare Better Together :</h2><br>Discover Madurai’s healthcare at your fingertips with our comprehensive hospital directory. From multi-speciality care to advanced surgical expertise, explore trusted hospitals across every specialty. Compare services, review facilities, and connect with the right healthcare provider to meet your needs, all in one convenient platform. </p>
+      <a href="" ><button class="dance1">Our specialties</button></a>
+      </div>
+    </div>
+      </div>
+      <hr>
+
+<div class="see">
+      <h4>HOW IT WORKS</h4>
+      <div class="more">
+      <h2>How it Helps You to Make Appointment</h2>
+      </div>
+      </div>
+<img src="{% static 'apponitment.jpg' %}" alt=""  width="1500px" height="500px" style="padding: 20px;margin-left:20px;">
+<div class="discription">
+<button class="happy"><a href="/books">Make an Appointment</a></button>
+</div>
+
+
+    </section><br>
+
+
+  
+    <footer>
+           <div class="moon">
+        
+    <img src=" {%  static 'WhatsApp Image 2025-09-15 at 10.55.42 AM.jpeg' %}" width="450px" height="300px" style="border-radius: 130px;">
+
+    <div class="loss">
+            <h4>Contacts:</h4><br>  
+    </div>
+    <div class="jii">
+     <p><i class="fa-regular fa-envelope"></i><a href="">Maduarihealthcare@gmail.com</a></p><br>
+     <div class="gain">
+     <i class="fa-solid fa-phone"><a href="">+917010084006</a></i>
+     </div>
+     
+
+     <div class="hi">
+
+      <a href=""><i class="fa-brands fa-instagram"></i></a></i>
+     <a href=""> <i class="fa-brands fa-square-facebook"></i></a></i>
+      <a href=""><i class="fa-brands fa-youtube"></i></a></i>
+      <a href=""><i class="fa-brands fa-linkedin"></i></a></i>
+      </div>
+      </div>
+         <div class="may">
+            <h4>Quick Links:</h4>
+                   <a href="homepage.html" class="chii">Home</a>
+                   <div class="kaa"><br>
+                       <a href=".//aboutus.html" class="chii">About us</a>
+                   </div><br>
+                   <a href=".//departments.html" class="chii" >Department </i></a>
+       <div class="kaa"><br>
+       <a href="#main" class="chii">Multispeciality </a></li>
+       </div><br>
+       <a href="" class="chii">Contact</a></li>
+         </div>
+
+       
+     </footer>
+    <div class="cool">
+    <p>copyright&#169 2025 Maduarihealthcare hospital.All rights reserved</p>
+    </div>
+  
+
+   </body>
+</html>

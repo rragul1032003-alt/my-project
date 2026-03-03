@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     {% load static %}
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+         *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+         }
+    
+    
+    .like{
+    text-align: center;
+    color: #e52165;
+    
+  }
+  .red{
+    font-size: 22px;
+    padding:40px;
+    background-color: #0d1137;
+    color: whitesmoke;
+
+  }
+  #colors{
+    display: flex;
+    width: 100%;
+    font-size:18px;
+   
+    justify-content: center;
+   
+
+  }
+  .green{
+    padding-right:120px;  
+    margin-top:15px;
+  }
+  .blue{
+    padding-right:80px;
+    margin-bottom: 20px;
+  }
+  h3{
+    font-size:45px;
+  }
+  h2{
+    color: #e52165;
+  }
+  
+ img{
+            padding:25px;
+            margin-left: 30px;
+        }
+        footer{
+            background-color:#0d1137;
+            min-height:400px;
+            display: flex;
+            
+            
+        }
+    a{
+            color:whitesmoke;
+            margin-left:55px;
+            font-size:22px;
+            
+            
+        }
+        .loss{
+            color:#e52165;
+            font-size:22px;
+            margin-left:55px;
+            margin-top: 30px;
+        }
+       .hi {
+
+            color: whitesmoke;
+            margin-right:65px;
+            font-size:33px;
+             margin-top:60px; 
+            display: flex;
+        
+        }
+        .jii{
+            color: whitesmoke;
+            margin-left:55px;
+            margin-top:60px;
+           
+        }
+        .a:hover::before {
+  transform: scale(1.5);
+  box-shadow: 0 0 60px  #dfd10a;
+}
+
+.a:hover {
+  color: #dfd10a;
+  box-shadow: 0 0 8px #dfd10a;
+  text-shadow: 0 0 8px #dfd10a;
+}
+.moon {
+    display: flex;
+    margin-right: 30px;
+}
+.may{
+    color:#e52165;
+    font-size: 22px;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+.may{
+    padding:20px;
+    
+}
+.chii{
+    text-decoration: none;
+    top: 20px;    
+
+}
+.cool{
+    font-size: 25px;
+    
+    background-color: #0d1137;
+    color: whitesmoke;
+    text-align: center;
+    height:100px;
+    padding: 20px;
+
+}
+.gi{
+ text-align: center;
+  background-color: #0d1137;
+  
+}
+  
+
+</style>
+</head>
+<body>
+     <article>
+       
+      
+  <div class="like">
+           <h3>About us</h3>
+          
+          
+  </div>
+  <img src="{% static 'pexels-pixabay-40568.jpg' %}" alt="" width="1400px" height="500px" style="margin-left:70px;">
+         
+          <div class="red">
+             <h2>WHO we are</h2>
+             <h3>Madurai healthcare </h3>
+          <p>Welcome to Madurai Health Connect, your trusted gateway to the city's leading hospitals and healthcare services. Our mission is to make quality medical care accessible, transparent, and easy to navigate for every resident of Madurai. We are a community-driven platform that helps you effortlessly find the right hospital, whether you need emergency care, specialized treatment, or routine checkups. Our curated directory provides a comprehensive list of hospitals and clinics, with details on specialties, facilities, contact information, and locations, regularly updated for accuracy and reliability through a user-friendly interface. We also highlight top-rated healthcare providers, showcase the latest medical advancements in the city, and share health tips to keep you informed. With our platform, you can make well-informed decisions about your healthcare. We aim to connect patients with the right medical professionals at the right time. Our vision is to build a healthier and more connected Madurai.</p>
+         </div><br>
+         <div id="colors">
+        <div class="green"> 
+          <img src="{% static 'vision.jpg' %}" alt="" width="200px" height="200px">
+         <h4><b>Our Vision</b></h4>
+         <p>To be the most trusted and comprehensive healthcare<br> directory in Madurai, connecting people to the right<br> hospitals, doctors, and medical services for their needs<p>
+           </div>
+           <div class="blue">
+         <img class="loss" src="{ % static 'misson .jpg' %}" alt="" width="180px" height="180px">
+        <h4><b>Our Mission</b></h4>
+        <p>To simplify healthcare access by providing accurate, up-<br>to-date hospital information, enabling informed decisions,<br> and bridging the gap between patients and quality.</p>
+        </div>
+        <div class="yellow">
+         <img src="{% static 'quality-line-icon-free-vector.jpg' %}" alt="" width="200px" eight="200px">
+        <h4><b>Ouality Policy</b></h4>
+        <p>We ensure our listings are verified, our information<br> is reliable, and our platform is user-friendly <br> so every search leads to better healthcare choices.</p>
+       </div>
+       </div><br>
+<div class="gi">
+       <img src="{% static '2patient.png' %}" width="400px" height="200px" style="border-radius: 140px; ">
+       <img src="{% static '3patient.png' %}" width="400px" height="200px" style="border-radius: 140px;">
+       <img src="{% static '2patient - Copy.png' %}" alt="" width="400px" height="200px" style="border-radius: 140px;"><hr><hr><hr>
+</div>
+
+
+
+
+
+
+
+
+       <footer>
+           <div class="moon">
+        
+    <img src="{% static 'WhatsApp Image 2025-09-15 at 10.55.42 AM.jpeg' %}" width="450px" height="300px" style="border-radius: 140px;">
+
+    <div class="loss">
+            <h4>Contacts:</h4><br>  
+    </div>
+    <div class="jii">
+     <p><i class="fa-regular fa-envelope"></i><a href="">Maduarihealthcare@gmail.com</a></p><br>
+     <div class="gain">
+     <i class="fa-solid fa-phone"><a href="">+917010084006</a></i>
+     </div>
+     
+
+     <div class="hi">
+
+      <a href=""><i class="fa-brands fa-instagram"></i></a></i>
+     <a href=""> <i class="fa-brands fa-square-facebook"></i></a></i>
+      <a href=""><i class="fa-brands fa-youtube"></i></a></i>
+      <a href=""><i class="fa-brands fa-linkedin"></i></a></i>
+      </div>
+    </div>
+
+   <div class="may">
+       <h4>Quick Links:</h4> 
+       <a href="homepage.html" class="chii">Home</a>
+       <div class="kaa"><br>
+       <a href=".//aboutus.html" class="chii">About us</a>
+       </div><br>
+       <a href=".//departments.html" class="chii" >Department </i></a>
+       <div class="kaa"><br>
+       <a href="#main" class="chii">Multispeciality </a></li>
+       </div><br>
+       <a href="" class="chii">Contact</a></li>
+
+       
+       </footer>
+    <div class="cool">
+    <p>copyright&#169 2025 Maduarihealthcare hospital.All rights reserved</p>
+    </div>
+    
+      
+    
+ </body>
+</html>

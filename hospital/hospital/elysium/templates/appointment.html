@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    {% load static %}
+</head>
+<body>
+    <body style="font-family: Arial, sans-serif; margin: 20px; background-color: #f5faff;">
+
+  <h1 style="color: #0077b6; text-align: center;">Hospital Appointment Booking</h1>
+  <p style="text-align: center;">Fill in the form below to book your appointment</p>
+
+  <form  method="post" style="max-width: 500px; margin: auto; background: #ffffff; padding: 20px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+    {% csrf_token %}
+    {{ form.non_field_errors}}
+
+
+
+
+    <label for="id_team_name" id="">Full Name:</label><br>
+    {{form.team_name.errors}}
+    {{form.team_name}} <br> <br>
+      <label for="id_speciality" id="">Enter the specialities:</label><br>
+    {{form.speciality.errors}}
+    {{form.speciality}} <br> <br>
+       <label for="id_time" id="">Enter the time:</label><br>
+    {{form.time.errors}}
+    {{form.time}} <br> <br>
+       <label for="id_date" id="">Enter the date:</label><br>
+    {{form.date.errors}}
+    {{form.date}} <br> <br>
+      <label for="id_doctor" id="">Enter the doctor name:</label><br>
+    {{form.doctor.errors}}
+    {{form.doctor}} <br> <br>
+
+
+
+
+
+<!--    <label for="email">Email Address:</label><br>-->
+<!--    <input type="email" id="email" name="email" required style="width: 100%; padding: 8px; margin: 8px 0;"><br>-->
+
+<!--    <label for="phone">Phone Number:</label><br>-->
+<!--    <input type="tel" id="phone" name="phone" required style="width: 100%; padding: 8px; margin: 8px 0;"><br>-->
+
+<!--    <label for="hospital">Select Hospital:</label><br>-->
+<!--    <select id="hospital" name="hospital" required style="width: 100%; padding: 8px; margin: 8px 0;">-->
+<!--      <option value="">&#45;&#45;Choose Hospital&#45;&#45;</option>-->
+<!--      <option value="city-hospital">City Hospital</option>-->
+<!--      <option value="apollo">Apollo Hospital</option>-->
+<!--      <option value="fortis">Fortis Hospital</option>-->
+<!--      <option value="global">Global Hospital</option>-->
+<!--      <option value="government">Government General Hospital</option>-->
+<!--    </select><br>-->
+
+<!--    <label for="department">Select Department:</label><br>-->
+<!--    <select id="department" name="department" required style="width: 100%; padding: 8px; margin: 8px 0;">-->
+<!--      <option value="">&#45;&#45;Choose Department&#45;&#45;</option>-->
+<!--      <option value="cardiology">Cardiology</option>-->
+<!--      <option value="neurology">Neurology</option>-->
+<!--      <option value="orthopedics">Orthopedics</option>-->
+<!--      <option value="pediatrics">Pediatrics</option>-->
+<!--      <option value="general">General Medicine</option>-->
+<!--    </select><br>-->
+
+<!--    <label for="doctor">Preferred Doctor:</label><br>-->
+<!--    <input type="text" id="doctor" name="doctor" placeholder="Optional" style="width: 100%; padding: 8px; margin: 8px 0;"><br>-->
+
+<!--    <label for="date">Appointment Date:</label><br>-->
+<!--    <input type="date" id="date" name="date" required style="width: 100%; padding: 8px; margin: 8px 0;"><br>-->
+
+<!--    <label for="time">Appointment Time:</label><br>-->
+<!--    <input type="time" id="time" name="time" required style="width: 100%; padding: 8px; margin: 8px 0;"><br>-->
+
+<!--    <label for="message">Additional Notes:</label><br>-->
+<!--    <textarea id="message" name="message" rows="4" style="width: 100%; padding: 8px; margin: 8px 0;"></textarea><br>-->
+
+    <button type="submit" value="confirm" name="action" style="width: 100%; padding: 10px; background-color: #0077b6; color: white; border: none; border-radius: 5px; cursor: pointer;">
+     Book Appointment
+    </button>
+  </form>
+</body>
+ </html>

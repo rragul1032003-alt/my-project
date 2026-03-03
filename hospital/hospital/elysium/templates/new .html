@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    {% load static %}
+    <style>
+        * {
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+
+        h1{
+            text-align: center;
+        }
+    .hi{
+        border: 1px solid rgb(231, 223, 223);
+    padding: 20px;
+    border-radius: 10px;
+    background: white;
+     transition: transform 0.3s ease-in-out;
+    }
+
+    #local{
+        width: 100%;
+        min-height: auto;
+         display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            padding: 20px;
+            margin-top: 80px;
+           
+        
+    }
+    .hi:hover{
+            transform: scale(1.1);
+
+        }
+        .note{
+            max-height: 200px;
+            display: flex;
+            gap: 30px;
+            
+        }
+        
+    
+  
+    </style>
+</head>
+<body>
+     <h1><u>Top 10 Multispeciality Hospitals in Madurai</u></h1>
+        
+     <div id="local">
+
+            <div class="hi">
+            <a href="https://www.velammalhospital.com/index.php"><h3>Velammal Medical College Hospital </h3></a>
+            <p>Toll Gate, Madurai-Tuticorin Ring Road,Velammal Village,Anuppanadi Near <br>Chinthamani,Madurai,
+                 Tamil Nadu 625009</p>
+            <h4>OPD TIMINGS :</h4>
+            <P>Mon-Sun / 24 Hours</P><br>
+          
+            <a href="https://www.velammalhospital.com/index.php"><img src=" {% static 'velammal.jpg' %}" width="350px" height="250px" alt="" style="border: 4px solid black;"></a><br><br>
+            <div class="note">
+          <p>Contact No : <p>
+          <b>4527113333</b>
+          <p>Emergency No :</p>
+          <b>0452 7113333</b>
+         
+          </div>
+
+            </div>
+
+            
+            
+
+        <div class="hi">
+          <a href="https://www.apollohospitals.com/hospital/madurai"><h3>Apollo Specialty Hospital </h3></a>
+            <p>Apollo Speciality Hospital, Lake View Road, Kk Nagar, Madurai, Tamil Nadu - 625020</p>
+            <h4>OPD TIMINGS :</h4>
+            <P>Mon-Sun / 24 Hours</P><br>
+             <a href="https://www.apollohospitals.com/hospital/madurai"><img src="{% static 'apollo.jpg'%}" alt="" width="350px" height="250px"></a><br><br>
+             <div class="note">
+                <p>Contact No :</p>
+                <b>+91 4043441066</b>
+                <p>Emergency No :</p>
+                <b>1066</b>
+             </div>
+             
+            
+         
+        </div>
+       
+            
+  
+        
+       
+        <div class="hi">
+            <a href="https://mmhrc.in/"><h3>Meenakshi Mission Hospital & Research Centre</h3></a>
+            <p> Lake Area, Melur Main Rd, Madurai, Tamil Nadu 625107</p>
+            <h4>OPD TIMINGS :</h4>
+            <p>Mon-Sun / 24 Hours</p>
+            <a href="https://mmhrc.in/"><img src="{% static 'meenakshi.jpg' %}" alt="" width="350px" height="250px" ></a><br><br>
+             <div class="note">
+          <p>Contact No : <p>
+          <b>98947 78897</b>
+          <p>Emergency No :</p>
+          <b>98421 23232</b>
+          </div>
+       
+       
+        </div>
+
+       
+
+         <div class="hi">
+            <a href="https://www.vadamalayan.org/"><h3>Vadamalayan Hospitals Pvt Ltd </h3></a>
+            <p> 15/1, Jawahar Road, Chinna Chokkikulam,Madurai-625 002.</p>
+            <h4>OPD TIMINGS :</h4>
+            <p>Mon-Sun / 24 Hours</p>
+            <a href="https://www.vadamalayan.org/"><img src="{ % static 'vadamalayan.jpg' % }" alt="" width="350px" height="250px"></a><br><br>
+            <div class="note">
+                <p>Contact No:</p>
+                <b> 0452 2501033</b>
+                
+            </div>
+        
+             </div>
+
+
+
+             <div class="hi">
+            <a href="https://vikramhospitals.org/"><h3>Vikram Multispeciality Hospita </h3></a>
+            <p> 15/1, Jawahar Road, Chinna Chokkikulam,Madurai-625 002.</p>
+            <h4>OPD TIMINGS :</h4>
+            <p>Mon-Sun / 24 Hours</p>
+            <a href="https://vikramhospitals.org/"><img src="{ % static 'vikram .jpg' %}" alt="" width="350px" height="250px" style="border: 4px solid black;"></a><br><br>
+             <div class="note">
+          <p>Contact No : <p>
+          <b>9442647901</b>
+          
+          </div>
+             </div>
+             <div class="hi">
+            <a href="https://preethihospitals.com/"><h3>Preethi Multispeciality & Orthopedics Hospital </h3> </a>
+            <p> 50 Melur Main Road,Uthangudi, Madurai-625 107..</p>
+            <h4>OPD TIMINGS :</h4>
+            <p>Mon-Sun / 24 Hours</p>
+            <a href="https://preethihospitals.com/"><img src="{% static 'preethi1.jpg' %}" alt="" width="350px" height="250px" style="border: 4px solid black "></a><br><br>
+             </div>
+
+              <div class="hi">
+            <a href="https://www.ntchospitals.com/"><h3>NTC Multispeciality Hospital  </h3></a>
+            <p> 187, Thathaneri Main Rd, near ESI Hospital, Vaithiyanathapuram, Madurai, Tamil Nadu 625018</p>
+            <h4>OPD TIMINGS :</h4>
+            <p>Mon-Sun / 24 Hours</p>
+            <a href="https://www.ntchospitals.com/"><img src="{% static 'ntc.jpg' %}" alt="" width="350px" height="250px" style="border: 4px solid black"></a><br><br>
+             <div class="note">
+          <p>Contact No : <p>
+          <b>63856 02664</b>
+          </div>
+          </div>
+            
+             
+            <div class="hi">
+            <a href="https://aristohospital.com/" ><h3>Aristo Speciality Hospital </h3></a>
+            <p> 50B, Bypass Rd, opp. Aparna Towers, Ponmeni, Madurai, Tamil Nadu 625016</p>
+            <h4>OPD TIMINGS :</h4>
+            <p>Mon-Sun / 24 Hours</p>
+            <a href="https://aristohospital.com/"><img src="{% static 'aristo.jpg' %}" alt="" width="350px" height="250px" style="border: 4px solid black"></a><br><br>
+            <div class="note">
+                <P>Contact No:</P>
+                <b>91 83444 11127</b>
+               
+            </div>
+            </div>
+             
+
+
+                 <div class="hi">
+            <a href=https://www.saravanahospital.org/"><h3> Saravana Multispeciality Hospital  </h3> </a>
+            <p> Maruthupandiar, 7-A, Pattukottai Kalyana Sundaram St, Poonthamalli Nagar, Madurai, Tamil Nadu 625002</p>
+            <h4>OPD TIMINGS :</h4>
+            <p>Mon-Sun / 24 Hours</p>
+            <a href="https://www.saravanahospital.org/"><img src="{% static 'saravanan.jpg'%}" alt="" width="350px" height="250px" style="border: 4px solid black;"></a><br><br>
+             <div class="note">
+          <p>Contact No : <p>
+          <b>0452 - 2446004</b>
+          </div>
+          </div>
+        
+ 
+</body>
+</html>

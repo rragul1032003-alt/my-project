@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     {% load static %}
+    <style>
+       * {
+        margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+
+        } 
+        h1{
+            text-align: center;
+        }
+         .hi{
+        border: 1px solid rgb(231, 223, 223);
+    padding: 20px;
+    border-radius: 10px;
+    background: white;
+     transition: transform 0.3s ease-in-out;
+    }
+
+    #local{
+        width: 100%;
+        min-height: auto;
+         display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            padding: 20px;
+            margin-top: 80px;
+           
+        
+    }
+    .hi:hover{
+            transform: scale(1.1);
+
+        }
+        .note{
+            max-height: 200px;
+            display: flex;
+            gap: 30px;
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="local">
+     <div class="hi">
+            <a href="https://www.velammalhospital.com/index.php"><h3>Noor Dental  Clinic </h3></a>
+            <p> 41-B, PT Rajan Rd, opposite to O.C.P.M BACK GATE,<br> Narimedu, Madurai, Tamil Nadu 625002
+                 Tamil Nadu 625009</p>
+            <h4>OPD TIMINGS :</h4>
+            <P>Mon-sat : 09:00AM -09:00PM</P>
+            <p>sunday : 09:00AM - 01:30PM</p>
+            <img src="{ % static 'noordental.jpg' %}" alt="" width="350px" height="250px\" style="padding: 20px;">
+            <div class="note">
+                <p>Contact No:</p>
+                <b>8489299299</b>
+
+            </div>
+
+            <div class="hi">
+            <a href="https://www.velammalhospital.com/index.php"><h3>Madura Dental Clinic </h3></a>
+            <p>No 278, Goods Shed St, near Railway station, Madurai Main, Madurai, Tamil Nadu 625001</p>
+            <h4>OPD TIMINGS :</h4>
+            <P> Mon- Sun : 10AM-2PM - 5PM-9PM</P>
+            <img src=" { % static 'madura dental .jpg' %}" alt="" width="350px" height="250px" style="padding: 20px;">
+            <div class="note">
+                <p>Contact No :</p>
+                <b>09944724564</b>
+            </div>
+
+            <div class="hi">
+            <a href="https://www.velammalhospital.com/index.php"><h3>ToothZone Dental Clinic </h3></a>
+            <p>A4/2, KK Nagar Main Rd, opp. to Bata Showroom, next to Apollo pharmacy,<br> Mellur, KK Nagar, Madurai, Tamil Nadu 625020.</p>
+            <h4>OPD TIMINGS :</h4>
+            <P> Mon- Sat : 10:00AM - 08:00PM </P>
+            <img src="{ % static 'toothzone.jpg' %}" alt="" width="350px" height="250px" style="padding: 20px;">
+            <div class="note">
+                <p>Contact No :</p>
+                <b>8925525433</b>
+    </body>
+</html>

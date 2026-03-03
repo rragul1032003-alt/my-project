@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    {% load static %}
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+         }  
+        .zoom {
+  transition: transform .2s;
+}
+.zoom:hover {
+  transform: scale(1.1);
+}
+.names{
+    text-align: center;
+    font-size: 22px;
+    row-gap: 20px;
+}
+#contaniner4{
+   width: 100%;
+    display: grid;
+    grid-template-columns:50px 50px 0px 0px ;
+    gap:350px;
+    height: fit-content;
+     border: 4px solid black;
+     row-gap: 20px;
+     background-color:#0d1137;
+    
+  }
+  .move{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  width: 100;
+}
+    
+ .aijth{
+    display: block;
+    margin-left:90px;
+    font-size: 22px;
+    color:#e52165;
+    width:150px;
+   height:50px;
+    margin-top: 20px; 
+    
+  }
+   h1{
+        text-align: center;
+        padding: 20px;
+    }  
+   .hi{
+    border: 2px solid black;}
+     img{
+    margin-left:60px;
+   } 
+  img{
+            padding:25px;
+            margin-left: 30px;
+        }
+        footer{
+            background-color:#0d1137;
+            min-height:400px;
+            display: flex;
+            
+            
+        }
+    a{
+            color:whitesmoke;
+            margin-left:55px;
+            font-size:22px;
+            
+            
+        }
+        .loss{
+            color:#e52165;
+            font-size:22px;
+            margin-left:55px;
+            margin-top: 30px;
+        }
+       .hi {
+
+            color: whitesmoke;
+            margin-right:65px;
+            font-size:33px;
+             margin-top:60px; 
+            display: flex;
+        
+        }
+        .jii{
+            color: whitesmoke;
+            margin-left:55px;
+            margin-top:60px;
+           
+        }
+        .a:hover::before {
+  transform: scale(1.5);
+  box-shadow: 0 0 60px  #dfd10a;
+}
+
+.a:hover {
+  color: #dfd10a;
+  box-shadow: 0 0 8px #dfd10a;
+  text-shadow: 0 0 8px #dfd10a;
+}
+.moon {
+    display: flex;
+    margin-right: 30px;
+}
+.may{
+    color:#e52165;
+    font-size: 22px;
+    margin-top: 20px;
+    margin-left: 30px;
+}
+.may{
+    padding:20px;
+    
+}
+.chii{
+    text-decoration: none;
+    top: 20px;    
+
+}
+.cool{
+    font-size: 25px;
+    
+    background-color: #0d1137;
+    color: whitesmoke;
+    text-align: center;
+    height:100px;
+    padding: 20px;
+
+}
+        
+ 
+  
+
+    </style>
+</head>
+<body>
+    <aside>
+       
+        <h1>Excellence in Every Department, Care in Every Step </h1>
+         <div class="names">
+        <p>We are dedicated to delivering trusted, transparent, and forward-thinking healthcare services across all departments. With a focus on continuous improvement and innovation, our priority remains the well-being and satisfaction of every patient we serve.</p>
+        </div>
+        <img src="{% static 'doctors12.jpg' %}" alt="" width="1400px" height="600px" style="margin-left:80px;">
+      
+          <h1 class="move" style="color:#e52165;">Departments</h1>
+           <div id="contaniner4">
+              
+          <div class="vijay">
+          <div class="zoom">
+         <img  src="{% static 'cardiology.jpg' %}" alt="" width="200px" height="200px">
+         <a href="new .html" class="aijth">Anesthesiology</a> 
+         </div>
+         </div>
+
+         <div class="vijay">
+          <div class="zoom">
+         <img src="{% static 'cardiology.jpg' %}" alt="" width="200px" height="200px">
+         <a href=".//new .html" class="aijth">ardiology</a>
+         </div>
+         </div>
+
+         <div class="vijay">
+        <div class="zoom">
+         <img src="{% static 'dental.jpg' %}" alt="" width="200px" height="200px">
+         <a href="" class="aijth">Dentistry</a>
+         </div>
+         </div>
+
+         <div class="vijay">
+          <div class="zoom">
+         <img src="{% static 'dermotology.jpg' %}" alt="" width="200px" height="200px">
+         <a href="" class="aijth">Dermotology</a>
+         </div>
+         </div>
+         
+          <div class="vijay">
+             <div class="zoom">
+         <img src="{% static 'diabetes.jpg' %}" alt="" width="200px" height="200px">
+         <a href="" class="aijth">Diabetology</a>
+         </div>
+         </div>
+
+         <div class="vijay">
+          <div class="zoom">
+         <img src="{% static 'ENT.jpg'%}" alt="" width="200px" height="200px">
+         <a href="" class="aijth"> E.N.T</a>
+         </div>
+         </div>
+
+         <div class="vijay">
+          <div class="zoom">
+         <img src="{% static 'fertilityand IVF.jpg' %}" alt="" width="200px" height="200px">
+         <a href="" class="aijth"> Fertility and IVF</a>
+         </div>
+         </div>
+
+         <div class="vijay">
+           <div class="zoom">
+         <img src="{% static 'endrocrine.jpg' %}" alt="" width="200px" height="200px">
+         <a href="" class="aijth"> Endrocrinology</a>
+         </div>
+         </div>
+
+         <div class="vijay">
+           <div class="zoom">
+         <img src="{% static 'gastrology.jpg' %}" alt="" width="200px" height="200px">
+         <a href="" class="aijth">Gastrology</a>
+         </div>
+         </div>
+
+          <div class="vijay">
+           <div class="zoom">
+         <img src="{% static 'genrel icon.jpg' %}"  alt="" width="200px" height="200px">
+         <a href="" class="aijth">General Medicine</a>
+         </div>
+         </div>
+
+         <div class="vijay">
+          <div class="zoom">
+         <img src="{% static 'neurology.jpg' %}"  alt="" width="200px" height="200px">
+         <a href="" class="aijth">General Surgery</a>
+         </div>
+         </div>
+
+          <div class="vijay">
+             <div class="zoom">
+         <img src="{% static 'hemotology.jpg' %}"  alt="" width="200px" height="200px">
+         <a href="" class="aijth">Hematology</a>
+         </div>
+         </div>
+
+          <div class="vijay">
+             <div class="zoom">
+         <img src=" {% static 'nephrology.jpg' %}"  alt="" width="200px" height="200px">
+         <a href="" class="aijth">Nephrology</a>
+         </div>
+         </div>
+
+          <div class="vijay">
+            <div class="zoom">
+         <img src="{% static 'neurology.jpg' %}"  alt="" width="200px" height="200px">
+         <a href="" class="aijth">Neurology</a>
+         </div>
+          </div>
+
+        <div class="vijay">
+          <div class="zoom">
+         <img src="{% static 'neurosuregery.jpg' %}"  alt="" width="200px" height="200px">
+         <a href="" class="aijth">Neurosurgery</a>
+         </div>
+         </div>
+
+         <div class="vijay">
+           <div class="zoom">
+         <img src="{% static 'obstetrics and gynology' %}"   alt="" width="200px" height="200px">
+         <a href="" class="aijth">Obsetrics and Gynaecology</a>
+         </div>
+         </div>
+
+         <div class="vijay">
+           <div class="zoom">
+         <img src=".{% static 'Oncology.jpg' %}"  alt="" width="200px" height="200px">
+         <a href="" class="aijth">Oncology</a>
+         </div>
+         </div>
+
+          <div class="vijay">
+             <div class="zoom">
+         <img src=" {% static 'opthalamology.jpg' %}"  alt="" width="200px" height="200px">
+         <a href="" class="aijth">Opthalamology</a>
+         </div>
+         </div>
+
+          <div class="vijay">
+             <div class="zoom">
+         <img src=" { % static 'organ donation.jpg' % }"  alt="" width="200px" height="200px">
+         <a href="" class="aijth">Oragan Transplantation</a>
+         </div>
+         </div>
+
+         <div class="vijay">
+           <div class="zoom">
+         <img src="{% static 'orthopedic.jpg' %}"  alt="" width="200px" height="200px">
+         <a href="" class="aijth">Orthopedics</a>
+         </div>
+         </div>
+
+         <div class="vijay">
+           <div class="zoom">
+         <img src="{% static 'pediatrics.jpg' %}"  alt="" width="200px" height="200px">
+         <a href="" class="aijth">Pediatrics</a>
+         </div>
+         </div>
+
+          <div class="vijay">
+             <div class="zoom">
+         <img src="{% static 'plastic.jpg' %}"  alt="" width="200px" height="200px">
+         <a href="" class="aijth">Plastic and Cosmetic</a>
+         </div>
+         </div>
+
+          <div class="vijay">
+             <div class="zoom">
+         <img src=" {% static 'Radiology.jpg' %}"  alt="" width="200px" height="200px">
+         <a href="" class="aijth">Radiology</a>
+>         </div>
+         </div>
+
+         <div class="vijay">
+           <div class="zoom">
+         <img src="{% static 'urology.jpg' %}"  alt="" width="200px" height="200px">
+         <a href="" class="aijth">Urology</a>
+         </div>
+        </div>
+         </div>
+         </div>
+     
+       </aside><hr><hr>
+       <footer>
+           <div class="moon">
+        
+    <img src="{% static 'WhatsApp Image 2025-09-15 at 10.55.42 AM.jpeg' %}" alt="" width="450px" height="300px" style="border-radius: 100px;">
+
+    <div class="loss">
+            <h4>Contacts:</h4><br>  
+    </div>
+    <div class="jii">
+     <p><i class="fa-regular fa-envelope"></i><a href="">Maduarihealthcare@gmail.com</a></p><br>
+     <div class="gain">
+     <i class="fa-solid fa-phone"><a href="">+917010084006</a></i>
+     </div>
+     
+
+     <div class="hi">
+
+      <a href=""><i class="fa-brands fa-instagram"></i></a></i>
+      <a href=""> <i class="fa-brands fa-square-facebook"></i></a></i>
+      <a href=""><i class="fa-brands fa-youtube"></i></a></i>
+      <a href=""><i class="fa-brands fa-linkedin"></i></a></i>
+      </div>
+    </div>
+     <div class="may">
+       <h4>Quick Links:</h4>
+       <a href="homepage.html" class="chii">Home</a>
+       <div class="kaa"><br>
+       <a href=".//aboutus.html" class="chii">About us</a>
+       </div><br>
+       <a href=".//departments.html" class="chii" >Department </i></a>
+       <div class="kaa"><br>
+       <a href="#main" class="chii">Multispeciality </a></li>
+       </div><br>
+       <a href="" class="chii">Contact</a></li>
+     </div>
+
+       
+        </footer>
+    <div class="cool">
+    <p>copyright&#169 2025 Maduarihealthcare hospital.All rights reserved</p>
+    </div>
+
+</body>
+</html>
